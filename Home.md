@@ -10,6 +10,7 @@ For the addon to run properly it requires python3.4.2 and blender2.72b. Python i
 - matplotlib
 
 More installation details can be found here [link!]
+Important data-set requirements and specifications can be found here [link!]
 
 For better runtime performance, you need to set OMP_NUM_THREADS to 18.
 ```
