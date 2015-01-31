@@ -9,7 +9,8 @@ For the addon to run properly it requires python3.4.2 and blender2.72b. Python i
 - sklearn
 - matplotlib
 
-More installation details can be found here [link!]
+More installation details can be found here [software][]
+[software]:https://github.com/daniJb/glyco-analysis/wiki/Software-Installs
 
 Important data-set requirements and specifications can be found here [link!]
 
