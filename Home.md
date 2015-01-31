@@ -13,12 +13,12 @@ More installation details can be found here [link!]
 
 Important data-set requirements and specifications can be found here [link!]
 
-For better runtime performance, you need to set OMP_NUM_THREADS to 18.
+Runtime performance can be enhanced by assigning a value to the number of threads. E.g., it was found that 18 is best for a 40 processor cores machine:
 ```
 $ export OMP_NUM_THREADS=18
 ```
 
-This was tested on Linux SL6, CentOS7 and MacOSX (Yosemite/Mountain Lion).
+Add-on has been tested on Linux SL6, CentOS7 and MacOSX (Yosemite/Mountain Lion).
 
 #### Addon features:
 - hide/unhide group of objects based on selection.
