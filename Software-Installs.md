@@ -1,4 +1,5 @@
 ##1 Blender environment setup for custom module import
+
 This documentation explains basic steps in order to obtain a stable version of Python3.4 for blender. This is because the default bundle of python that comes with blender2.72 does not include most of the libraries needed by our add-on. Installations are almost the same for both Mac and Linux.
 
 ### Anaconda python distribution:
@@ -18,7 +19,7 @@ Pip3 is a python installer that comes by default with Python3.4. In case you hav
 $ which python
 ```
 
-Usually all python version exist in usr/local/bin. ``` $ ls /usr/local/bin/pyt* ``` This will show all python versions. We need python 3.4, so cd to that and then run:
+Usually all python versions exist in usr/local/bin. ``` $ ls /usr/local/bin/pyt* ``` Will show all python versions. We need python 3.4, so cd to that and then run:
 
 ```
 $ pip3 install numpy
@@ -28,11 +29,10 @@ $ pip3 install matplotlib
 ```
 
 Finally, from terminal where you run your blender executable, you need to set the path for python:
+
 (for mac)
 ```
-export PYTHONPATH=
-/Library/Frameworks/Python.framework/Versions/3.4/lib/python3.4/site-packages
-:$PYTHONPATH
+export PYTHONPATH=/Library/Frameworks/Python.framework/Versions/3.4/lib/python3.4/site-packages:$PYTHONPATH
 ```
 (linux)
 ```
@@ -41,7 +41,7 @@ export PYTHONPATH=/usr/local/lib/python3.4:/usr/local/lib/python3.4/site-package
 
 To test your new python bundle with blender:
 ```
-$ blender -python--console
+$ blender --python-console
 ```
 This will run blender's python console. Now test:
 ```
