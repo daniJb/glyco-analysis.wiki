@@ -80,7 +80,7 @@ This will run blender's python console. Now test:
 With all imports commands running successfully, you can load glycogen_analysis addon and enable it from within blender.
 
 ### Running blender from a bash script:
-Linking a local built of python to blender can be a tedious task when its required every time you launch blender. Therefore, we wrote a bash script that would set environment variables automatically and launch blender straight afterwords. In this case you don't need to launch blender from within Applications.
+Linking a local build of python to blender can be a tedious task when its required every time you launch blender. Therefore, we wrote a bash script that would set environment variables automatically and launch blender straight afterwords. In this case you don't need to launch blender from within Applications.
 
 After downloading the bash file, you can simply right click on the file and choose open with>>terminal (for mac) Or you can run it form terminal (mac & linux):
 ```
