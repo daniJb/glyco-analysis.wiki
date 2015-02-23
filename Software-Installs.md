@@ -6,6 +6,7 @@ This documentation explains basic steps in order to obtain a stable version of P
 This has been tested on Macosx10.8 and Yosemite. You can obtain an installation of all the libraries using [Anaconda][] which is a free python distribution. Note that you're going to install the python3.4 version of Anaconda. 
 [Anaconda]:https://store.continuum.io/cshop/anaconda/
 Once you're finshed from installing Anaconda, you can either manually adjust paths to the new bin and site-packages directories or download a bash script from the [source][] section that can do that for you. If you decided to go with the bash script, you can skip the remaining steps and continue with the last section below.
+
 After installing Anaconda, PATH should automatically be set for you, to double check, run:
 [source]:https://github.com/daniJb/glyco-analysis
 ```
@@ -78,7 +79,7 @@ This will run blender's python console. Now test:
 
 With all imports commands running successfully, you can load glycogen_analysis addon and enable it from within blender.
 
-### Running blender from Bash:
+### Running blender from a bash script:
 Linking a local built of python to blender can be a tedious task when its required every time you launch blender. Therefore, we wrote a bash script that would set environment variables automatically and launch blender straight afterwords. In this case you don't need to launch blender from within Applications.
 
 After downloading the bash file, you can simply right click on the file and choose open with>>terminal (for mac) Or you can run it form terminal (mac & linux):
