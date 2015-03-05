@@ -1,5 +1,5 @@
 
-### Data Specifications and Naming Conventions:
+### Naming Conventions and Neuromorph:
 
 Glycogen_Analysis was first developed as a tool to take data handled by Neuromorph for further analysis. [Neuromorph] [] is a set of tools created by scientists at EPFL in Switzerland, and designed to import, analyze, and visualize mesh models.
 [Neuromorph]:http://wiki.blender.org/index.php/Extensions:2.6/Py/Scripts/Neuro_tool
