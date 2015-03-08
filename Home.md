@@ -12,7 +12,8 @@ For the addon to run properly it requires python3.4.2 and blender2.72b. Python i
 More installation details can be found here [software][]
 [software]:https://github.com/daniJb/glyco-analysis/wiki/Software-Installs
 
-Important data-set requirements and specifications can be found here [link!]
+Important dataset requirements and specifications can be found [here][]
+[here]:https://github.com/daniJb/glyco-analysis/wiki/Naming-Conventions
 
 Runtime performance can be enhanced by assigning a value to the number of threads. E.g., it was found that 18 is best for a 40 processor cores machine:
 ```
