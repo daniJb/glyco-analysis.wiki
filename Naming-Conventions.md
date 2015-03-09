@@ -1,7 +1,7 @@
 
 ### Naming Conventions and Neuromorph:
 
-Glycogen_Analysis was developed as a tool to take data handled by Neuromorph for further analysis. [Neuromorph] [] is a set of tools created by scientists at EPFL in Switzerland, and designed to import, analyze, and visualize mesh models. It is important that the dataset gets to run through Neuromorph first, then analyse it using Glycogen_analsysi. Neuromorph takes care of open mesh objects by creating an exact duplicate of all vertices of that object and then perform a close on the loose endings to close it up. This is important to acquire volume values for cells such as boutons and spines.
+Glycogen_Analysis was developed as a tool to take data handled by Neuromorph for further analysis. [Neuromorph] [] is a set of tools created by scientists at EPFL in Switzerland, and designed to import, analyze, and visualize mesh models. It is important that your dataset gets to go through Neuromorph first, then analysed using Glycogen_analysis as a second step. Neuromorph takes care of open mesh objects by creating an exact duplicate of all vertices of that object and then perform a close on the loose endings to close it up. This is important to acquire volume values for cells such as boutons and spines which glycogen_analysis uses.
 
 [Neuromorph]:http://wiki.blender.org/index.php/Extensions:2.6/Py/Scripts/Neuro_tool
 
