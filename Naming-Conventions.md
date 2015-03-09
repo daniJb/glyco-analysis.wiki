@@ -1,10 +1,11 @@
 
 ### Naming Conventions and Neuromorph:
 
-Glycogen_Analysis was first developed as a tool to take data handled by Neuromorph for further analysis. [Neuromorph] [] is a set of tools created by scientists at EPFL in Switzerland, and designed to import, analyze, and visualize mesh models.
+Glycogen_Analysis was developed as a tool to take data handled by Neuromorph for further analysis. [Neuromorph] [] is a set of tools created by scientists at EPFL in Switzerland, and designed to import, analyze, and visualize mesh models. It is important that the dataset gets to run through Neuromorph first, then analyse it using Glycogen_analsysi. Neuromorph takes care of open mesh objects by creating an exact duplicate of all vertices of that object and then perform a close on the loose endings to close it up. This is important to acquire volume values for cells such as boutons and spines.
+
 [Neuromorph]:http://wiki.blender.org/index.php/Extensions:2.6/Py/Scripts/Neuro_tool
 
-So far, it is highly recommended to have Neuromorph enabled in blender while using Glycogen_analysis. However, work is in progress to enhance the addon, and expose it to other types of data sets.
+In addition to using Neuromorph to validate your dataset, it is highly recommended to have Neuromorph enabled in blender while using Glycogen_analysis. However, work is in progress to enhance the addon, and expose it to other types of data sets.
 
 
 Naming Conventions should be followed as mentioned in Neuromorph such as,  “axons”, “boutons”, “dendrites”, and “spines”. In addition, ‘Glycogen’ should be used as an object identifier for glycogens.
